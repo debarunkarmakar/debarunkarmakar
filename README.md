@@ -1,6 +1,6 @@
 ## Debarun Karmakar
 
-Building at [Odyssey](https://github.com/odysseyvc) and [Daedalus](https://debarunkarmakar.github.io/daedalus/). Writing at [debarun.com](https://debarun.com).
+Building at [Odyssey](https://github.com/odysseyvc). Writing at [debarun.com](https://debarun.com).
 
 ### Work
 
