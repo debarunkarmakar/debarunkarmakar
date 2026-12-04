@@ -12,8 +12,6 @@ Building at [Odyssey](https://github.com/odysseyvc) and [Daedalus](https://debar
 
 **[India, measured](https://github.com/debarunkarmakar/india-measured)**: India's economy tracked from official sources (World Bank, IMF, MoSPI, RBI, BIS and others), with daily and weekly series and a GDP nowcast. [Demo →](https://debarunkarmakar.github.io/india-measured/)
 
-**[Longitude](https://github.com/odysseyvc/longitude)**: a fellowship for exceptional Indian and Indian-origin talent. [Visit →](https://longitude-gilt.vercel.app)
-
 ### Elsewhere
 
 [debarun.com](https://debarun.com) · [X](https://x.com/DebarunKarmakar) · [LinkedIn](https://www.linkedin.com/in/debarunkarmakar)
